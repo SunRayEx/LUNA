@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=LUNA
+Name[zh_CN]=启动器
+Comment=Launchpad of Umbriel NoctAlia
+Comment[zh_CN]=Umbriel 的全屏应用启动器
+Exec=luna
+Icon=noctalia
+Terminal=false
+Categories=Utility;
+StartupWMClass=local.umbriel.Launchpad

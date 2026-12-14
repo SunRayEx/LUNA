@@ -1,0 +1,10 @@
+#!/bin/sh
+# LUNA — Launchpad of Umbriel NoctAlia
+set -eu
+
+config="${LUNA_CONFIG:-${XDG_CONFIG_HOME:-$HOME/.config}/umbriel/luna}"
+
+if ! qs ipc -p "$config" call launcher toggle 2>/dev/null; then
+    qs -d -n -p "$config"
+    exec qs ipc -p "$config" call launcher toggle
+fi
